@@ -1,0 +1,72 @@
+[
+  {
+    "id": "STR-001",
+    "name": "Essingan Core Sync",
+    "status": "Active",
+    "priority": "High",
+    "date": "2026-05-01"
+  },
+  {
+    "id": "STR-002",
+    "name": "Paiements Mobile Money",
+    "status": "Inactive",
+    "priority": "Medium",
+    "date": "2026-05-02"
+  },
+  {
+    "id": "STR-003",
+    "name": "Catalogue Produits",
+    "status": "Active",
+    "priority": "Low",
+    "date": "2026-05-03"
+  },
+  {
+    "id": "STR-004",
+    "name": "Alertes Fraude",
+    "status": "Active",
+    "priority": "High",
+    "date": "2026-05-04"
+  },
+  {
+    "id": "STR-005",
+    "name": "Tickets Support",
+    "status": "Inactive",
+    "priority": "Medium",
+    "date": "2026-05-05"
+  },
+  {
+    "id": "STR-006",
+    "name": "Inventaire Entrepots",
+    "status": "Active",
+    "priority": "Low",
+    "date": "2026-05-06"
+  },
+  {
+    "id": "STR-007",
+    "name": "CRM Prospects",
+    "status": "Inactive",
+    "priority": "High",
+    "date": "2026-05-07"
+  },
+  {
+    "id": "STR-008",
+    "name": "Rapports Finance",
+    "status": "Active",
+    "priority": "Medium",
+    "date": "2026-05-08"
+  },
+  {
+    "id": "STR-009",
+    "name": "Journal Audit",
+    "status": "Inactive",
+    "priority": "Low",
+    "date": "2026-05-09"
+  },
+  {
+    "id": "STR-010",
+    "name": "Notifications Clients",
+    "status": "Active",
+    "priority": "High",
+    "date": "2026-05-10"
+  }
+]
